@@ -21,6 +21,7 @@ I love tackling new challenges and learning new things!
 
 - 🌱 I've completed learning web app development with the FNB App Academy. I also spend some time learning full-stack development on TheOdinProject!
 - 📫 How to reach me: LinkedIn - Ndumiso Mbangeleli | Instagram: ndusprofile
+- Portfolio: https://ndumiso-mbangeleli.vercel.app/
 
 ### Frameworks & Programming Languages 
 ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
