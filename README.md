@@ -1,6 +1,6 @@
 # Ndumiso Mbangeleli
 
-### Computer Science undergraduate at Aston University
+### Full Stack Developer | Computer Science Graduate at Aston University
 
 I’m a computer science student interested in software engineering and full-stack development. I enjoy turning ideas into useful applications and learning through hands-on projects. I’ve completed web application development training with the FNB App Academy and continue to build my skills through The Odin Project.
 
