@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="84" viewBox="0 0 850 84" role="img" aria-label="Technologies">
+  <g font-family="Arial, sans-serif" font-size="14" font-weight="600" text-anchor="middle">
+    <rect x="0" y="0" width="160" height="34" rx="6" fill="#323330"/><text x="80" y="22" fill="#F7DF1E">JavaScript</text>
+    <rect x="172" y="0" width="160" height="34" rx="6" fill="#3178C6"/><text x="252" y="22" fill="#FFFFFF">TypeScript</text>
+    <rect x="344" y="0" width="160" height="34" rx="6" fill="#3670A0"/><text x="424" y="22" fill="#FFFFFF">Python</text>
+    <rect x="516" y="0" width="160" height="34" rx="6" fill="#ED8B00"/><text x="596" y="22" fill="#FFFFFF">Java</text>
+    <rect x="688" y="0" width="160" height="34" rx="6" fill="#20232A"/><text x="768" y="22" fill="#61DAFB">React</text>
+    <rect x="0" y="50" width="160" height="34" rx="6" fill="#6DA55F"/><text x="80" y="72" fill="#FFFFFF">Node.js</text>
+    <rect x="172" y="50" width="160" height="34" rx="6" fill="#404D59"/><text x="252" y="72" fill="#FFFFFF">Express</text>
+    <rect x="344" y="50" width="160" height="34" rx="6" fill="#38B2AC"/><text x="424" y="72" fill="#FFFFFF">Tailwind CSS</text>
+    <rect x="516" y="50" width="160" height="34" rx="6" fill="#4479A1"/><text x="596" y="72" fill="#FFFFFF">MySQL</text>
+    <rect x="688" y="50" width="160" height="34" rx="6" fill="#316192"/><text x="768" y="72" fill="#FFFFFF">PostgreSQL</text>
+  </g>
+</svg>
